@@ -29,7 +29,7 @@ The study classifies English product reviews into three classes (positive, neutr
 
 ## Dataset
 
-[171K Product Review with Sentiment Dataset](https://www.kaggle.com/datasets/mansithummar67/171k-product-review-with-sentiment-dataset) (Thummar, 2023, Kaggle). The data is **not included** in this repository. Download it from Kaggle and place the files as follows:
+[171K Product Review with Sentiment Dataset](https://www.kaggle.com/datasets/mansithummar67/171k-product-review-with-sentiment-dataset) (Thummar, 2023, Kaggle), licensed under **CC0: Public Domain**. A copy of the raw files is included in `data/` so that the notebooks run without downloading anything:
 
 ```
 data/
@@ -37,6 +37,8 @@ data/
 ├── Equal.csv         # examined in notebook 01, not used for training
 └── RATIO.csv         # examined in notebook 01, not used for training
 ```
+
+The processed files (`data/processed/`, including the train / validation / test split) are not included. They are recreated by running notebooks 01 and 02.
 
 After the data-quality audit (duplicates, label casing, broken characters), 144,466 unique reviews remain. They are split once into train / validation / test (70 / 15 / 15, stratified, seed 42).
 
